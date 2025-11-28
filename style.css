@@ -1,0 +1,139 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+.container{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.search-area{
+    display: flex;
+    justify-content: space-between;
+    width: 42rem;  
+    margin-top: 1rem; 
+    border: 1px solid rgb(149, 143, 143);
+    border-radius:1rem 1rem 1rem 1rem;
+    transition: all 0.1s ease-in-out;
+     box-shadow: 5px 5px 5px rgb(211, 201, 201),-5px 5px 5px rgb(211, 201, 201),5px -5px 5px rgb(211, 201, 201),-5px -5px 5px rgb(211, 201, 201);
+    user-select: none;    
+}
+.main-contain{
+    justify-self: center;
+}
+#inputArea{
+    flex: 1;
+    border: none;
+    outline: none;
+    width: 25rem;
+    margin-left: 0.5rem;
+    border-radius: 50rem ;   
+}
+#inputArea:active{   
+    border: none;
+    outline: none;
+}
+.searchBtn{
+    font-weight: 600;
+    padding: 0.4rem;
+    width: 5rem;
+    height: 2rem;  
+    border-radius: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.searchBtn:active{
+    background-color: transparent;
+}
+.hero-section{
+    margin-top: 1.5rem;
+    width: 38rem;
+    padding: 0.5rem;
+    border-radius: 0.2rem;
+    box-shadow: 2px 2px 5px rgb(171, 166, 166), -2px 2px 5px rgb(171, 166, 166), 2px -2px 5px rgb(171, 166, 166),  -2px -2px 5px rgb(171, 166, 166); 
+    transition: all 0.5s ease-in-out;
+}
+.hero-section:hover{
+    transform: rotate(5deg);
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+}
+.profileImage{
+    width: 6rem;
+    height: 6rem;
+    margin: 0.5rem;
+    border: 0.1rem solid rgb(211, 88, 17);
+    border-radius: 50%;
+    box-shadow: 5px 5px 5px rgb(115, 111, 111),-5px 5px 5px rgb(115, 111, 111),5px -5px 5px rgb(115, 111, 111),-5px -5px 5px rgb(115, 111, 111);
+    
+}
+.username1{
+    margin-top: 2rem;
+    margin-left: 0.5rem;
+}
+.profilename{
+    justify-self: center;
+    margin-top: 0.2rem;
+}
+.profile-link{
+    margin-top: 2rem;
+    margin-right: 0.5rem;
+}
+.profileBtn{
+    padding: 0.5rem 0.8rem;
+    font-weight: 600;
+    border-radius: 1rem;
+    background-color: rgb(51, 50, 48);
+    color: white;
+    border: none;
+    outline: none;
+}
+.profileBtn:hover{
+    box-shadow: 5px 5px 8px rgb(75, 72, 72),-5px 5px 8px rgb(75, 72, 72),5px -5px 8px rgb(75, 72, 72),-5px -5px 8px rgb(75, 72, 72);
+    background-color: rgb(201, 192, 192);
+    color: black;
+}
+.profileBtn:active{
+    color: white;
+    background-color: rgb(19, 18, 18);
+}
+
+.info p{
+    margin-top: 0.5rem;
+    
+}
+.fanfollowing{
+    padding: 
+    0.5rem;
+    display: flex;
+    justify-content: space-between;
+}
+.count{
+    margin-top: 0.8rem;
+}
+.count p{
+    font-size: 1.2rem;
+    padding: 0.2rem;
+    font-weight: bold;
+    justify-self: center;
+}
+.count h1{
+    font-size: 1.5rem;
+}
+.profile{
+    display: flex;
+}
+.loding{
+  justify-self: center;
+}
+.notfound{
+    justify-self: center;
+    color: red;
+}
